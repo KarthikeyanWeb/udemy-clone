@@ -98,7 +98,15 @@ display: block;
     border-radius: 20px;
     color: white;
     cursor: pointer;
+    border: solid #A435F0 1px;
+}
 
+.categories p:hover{
+
+    transition: 1s;
+    background-color: transparent;
+    color: black;
+    border: solid #A435F0 1px;
 }
 
 .recommended{
@@ -197,5 +205,23 @@ align-items: center;
     position: absolute;
     top: 10%;
     left: 10%;
+    animation-name: zoom;
+    animation-duration: 2s;
+    opacity: 0;
+    animation-fill-mode: forwards;
 
+}
+
+@keyframes zoom {
+    
+    0%{
+
+        transform: scale(0);
+    }
+
+    100%{
+
+        opacity: 1;
+        transform: scale(1);
+    }
 }

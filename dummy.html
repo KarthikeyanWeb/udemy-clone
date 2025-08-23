@@ -1,71 +1,67 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-  <style>
-    body {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh; /* center full page */
-      margin: 0;
-    }
+<style>
 
-    .carousel {
-      width: 400px;
-      height: 400px;
-      background-color: palevioletred;
-      position: relative; /* important: for absolute children */
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
 
-    /* h1 in center automatically because flex is used */
-    .carousel h1 {
-      margin: 0;
-      font-size: 3rem;
-      color: white;
-    }
+body{
 
-    /* Left arrow */
-    .img-1 {
-      position: absolute;
-      left: 10px;
-      top: 50%;
-      transform: translateY(-50%);
-    }
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  align-items: center;
+}
+  .box{
 
-    /* Right arrow */
-    .img-2 {
-      position: absolute;
-      right: 10px;
-      top: 50%;
-      transform: translateY(-50%);
-    }
+    background-color: red;
+    width: 400px;
+    height: 300px;
    
-  </style>
-</head>
-<body>
-  <div class="carousel">
-    <h1>1</h1>
-    <div class="img-1">
-      <img src="./images/back.png" width="50" height="50" alt="">
-    </div>
-    <div class="img-2">
-      <img src="./images/next.png" width="50" height="50" alt="">
-    </div>
-<div class="circle">
 
-   <div class="circle-1"></div>
-    <div class="circle-2"></div>
-    <div class="circle-3"></div>
-    <div class="circle-4"></div>
-</div>
+
+    display: flex;
+  justify-content: center;
+  flex-direction: row;
+  align-items: last baseline;
+  
  
+ }
 
-  </div>
-</body>
-</html>
+ /* button{
+
+  outline: none;
+  width: 100px;
+  padding: 10px;
+  border-radius: 30px;
+  margin-bottom: 5px;
+ box-shadow: rgba(0, 0, 0, 0.09) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+ animation: bounce;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+  
+ } */
+  
+  .box:hover{
+
+    transition: 2s;
+    transform: rotatey(180deg);
+  }
+
+/* @keyframes bounce {
+
+  0%{
+
+    transform: translateY(0);
+  }
+
+  50%{
+
+    transform: translateY(-150px);
+  }
+
+  100%{
+    transform: translateY(0);
+  }
+} */
+</style>
+
+<div class="box">
+<button>submit</button>
+</div>
