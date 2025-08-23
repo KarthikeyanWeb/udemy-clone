@@ -1,67 +1,20 @@
 <style>
 
+p{
 
-body{
-
-  display: flex;
-  justify-content: center;
-  flex-direction: row;
-  align-items: center;
+  font-size: 80px;
 }
-  .box{
 
-    background-color: red;
-    width: 400px;
-    height: 300px;
-   
+@media screen and (max-width:600px){
+
+  p{
+
+  font-size: 40px;
+}
 
 
-    display: flex;
-  justify-content: center;
-  flex-direction: row;
-  align-items: last baseline;
-  
- 
- }
-
- /* button{
-
-  outline: none;
-  width: 100px;
-  padding: 10px;
-  border-radius: 30px;
-  margin-bottom: 5px;
- box-shadow: rgba(0, 0, 0, 0.09) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
- animation: bounce;
-    animation-duration: 1s;
-    animation-iteration-count: infinite;
-  
- } */
-  
-  .box:hover{
-
-    transition: 2s;
-    transform: rotatey(180deg);
-  }
-
-/* @keyframes bounce {
-
-  0%{
-
-    transform: translateY(0);
-  }
-
-  50%{
-
-    transform: translateY(-150px);
-  }
-
-  100%{
-    transform: translateY(0);
-  }
-} */
+}
 </style>
 
-<div class="box">
-<button>submit</button>
-</div>
+
+<p>Hi, Hello How are you</p>
