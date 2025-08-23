@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh; /* center full page */
+      margin: 0;
+    }
+
+    .carousel {
+      width: 400px;
+      height: 400px;
+      background-color: palevioletred;
+      position: relative; /* important: for absolute children */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* h1 in center automatically because flex is used */
+    .carousel h1 {
+      margin: 0;
+      font-size: 3rem;
+      color: white;
+    }
+
+    /* Left arrow */
+    .img-1 {
+      position: absolute;
+      left: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    /* Right arrow */
+    .img-2 {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+   
+  </style>
+</head>
+<body>
+  <div class="carousel">
+    <h1>1</h1>
+    <div class="img-1">
+      <img src="./images/back.png" width="50" height="50" alt="">
+    </div>
+    <div class="img-2">
+      <img src="./images/next.png" width="50" height="50" alt="">
+    </div>
+<div class="circle">
+
+   <div class="circle-1"></div>
+    <div class="circle-2"></div>
+    <div class="circle-3"></div>
+    <div class="circle-4"></div>
+</div>
+ 
+
+  </div>
+</body>
+</html>
